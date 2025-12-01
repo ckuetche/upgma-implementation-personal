@@ -1,4 +1,4 @@
-UPGMA distance method (Unweighted Pair Group with Arithmetic Mean) README.txt
+UPGMA distance method (Unweighted Pair Group with Arithmetic Mean) README.txt 1st Draft
 
 Things you need:
 a. Monitoring for how many clusters remain
@@ -67,5 +67,6 @@ if (length(unique) == 1) stop
 stop when your number of unique cluster is one.
 
 leaf is the row
+
 
 
